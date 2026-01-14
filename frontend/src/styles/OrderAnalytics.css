@@ -1,0 +1,33 @@
+.orders-section { background: white; border-radius: 0.5rem; padding: 2rem; box-shadow: var(--shadow); }
+
+.analytics-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+
+.analytics-table thead { background: #ffffff; border-bottom: 1px solid var(--border); }
+
+.analytics-table th { padding: 1rem; text-align: left; font-weight: 700; white-space: nowrap; }
+
+.analytics-table td { padding: 1rem; border-bottom: 1px solid var(--border); text-align: left; }
+
+.analytics-table td.order-number { text-align: left; font-weight: 600; }
+
+.analytics-table tbody tr:hover { background: var(--light-bg); }
+
+.analytics-table td.highlight-sales { background: #ffffff; font-weight: 600; }
+
+.analytics-table td.highlight-profit { background: #ffffff; font-weight: 600; }
+
+.analytics-table td.highlight-margin { background: #ffffff; color: #000000; font-weight: 600; }
+
+.empty-state { text-align: center; padding: 2rem; color: var(--text-light); }
+
+@media (max-width: 1024px) {
+  .analytics-table { font-size: 0.75rem; }
+  .analytics-table th, .analytics-table td { padding: 0.75rem 0.5rem; }
+}
+
+@media (max-width: 768px) {
+  .orders-section { padding: 1.5rem; }
+  .table-container { overflow-x: auto; }
+  .analytics-table { font-size: 0.7rem; min-width: 900px; }
+}
+
